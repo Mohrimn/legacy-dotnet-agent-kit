@@ -1,0 +1,3 @@
+display_name: Legacy .NET Agent Kit
+short_description: Map and modernize legacy .NET systems safely with agent workflows.
+default_prompt: Use LegacyDotnetAgentKit to inspect this legacy .NET area, map current behavior, identify migration risks, and propose a small behavior-preserving modernization slice.
